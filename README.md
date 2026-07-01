@@ -10,7 +10,7 @@
 
 Project ECHO explores whether recurring patterns in human behavior emerge during periods of economic, political, and social instability.
 
-Rather than attempting to predict individual events, ECHO investigates whether societies consistently respond to uncertainty in recognizable ways. The project combines public datasets—including economic indicators, political events, cultural trends, and digital behavior—to identify relationships between historical conditions and collective human responses.
+Rather than attempting to predict individual events, ECHO investigates whether societies consistently respond to uncertainty in recognizable ways. The project combines public datasets ncluding economic indicators, political events, cultural trends, and digital behavior to identify relationships between historical conditions and collective human responses.
 
 The central question is simple:
 
